@@ -1,36 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# GlamNest — Frontend
+
+> Discover, compare and book the finest beauty salons near you.
+
+GlamNest is a full-stack beauty services aggregator platform built with Next.js. Customers can browse beauty salons by category, view detailed salon profiles, book appointments and leave reviews — all in one elegant destination.
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Language:** JavaScript
+- **Styling:** CSS-in-JS (inline styles) + Google Fonts
+- **Fonts:** Playfair Display, Inter
+- **Images:** Unsplash (free HD photos)
+- **Authentication:** JWT (stored in localStorage)
+
+---
+
+## Features
+
+- 🎬 Full screen auto-sliding hero with 7 beauty category slides
+- ⭕ Circle category browser with hover animations
+- 🏆 Featured salons grid with HD images and ratings
+- 📖 How it works section with oval women photos
+- 🔐 Login page — glassmorphism card over full screen HD background
+- 📝 Signup page — customer and business roles
+- 🌸 Luxury warm editorial design — cream, beige, caramel, gold palette
+- 📱 Responsive layout
+
+---
+
+## Pages
+
+| Page | Route |
+|---|---|
+| Home | `/` |
+| Login | `/login` |
+| Signup | `/signup` |
+| Salons Listing | `/salons` (coming soon) |
+| Salon Detail | `/salons/:id` (coming soon) |
+| Booking | `/booking` (coming soon) |
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+- Node.js v18+
+- npm v9+
+- GlamNest backend running on `http://localhost:5000`
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/glamnest-frontend.git
+
+# Go into the project
+cd glamnest-frontend
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
+src/
+├── app/
+│   ├── page.js              # Home page
+│   ├── layout.js            # Root layout with Navbar + Footer
+│   ├── globals.css          # Global styles and CSS variables
+│   ├── login/
+│   │   └── page.js          # Login page
+│   └── signup/
+│       └── page.js          # Signup page
+├── components/
+│   ├── Navbar.js            # Sticky glassmorphism navbar
+│   ├── HeroSection.js       # Auto-sliding hero
+│   ├── CategoriesSection.js # Circle category cards
+│   ├── FeaturedSalons.js    # Salon grid cards
+│   ├── HowItWorks.js        # Steps with oval photos
+│   └── Footer.js            # Dark luxury footer
+└── lib/
+└── api.js               # All API calls to backend
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Environment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+No `.env` file needed for frontend. The backend URL is set in `src/lib/api.js`:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```js
+const API_URL = "http://localhost:5000/api"
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Color Palette
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Variable | Color | Usage |
+|---|---|---|
+| `--cream` | `#faf6f1` | Page background |
+| `--caramel` | `#c49a6c` | Primary accent |
+| `--brown` | `#6b4226` | Buttons, headings |
+| `--gold` | `#c9a96e` | Hero accents |
+| `--dark` | `#1a0e08` | Dark text |
+| `--muted` | `#8a7060` | Subtle text |
+
+---
+
+## Upcoming Features
+
+- [ ] Salons listing page with filters
+- [ ] Individual salon profile page
+- [ ] Booking system with calendar
+- [ ] Business owner dashboard
+- [ ] AI smart recommendations
+- [ ] AI chatbot assistant
+- [ ] Review sentiment analysis
+- [ ] Mobile responsive improvements
+
+---
+
+## Author
+
+**Vaishnavi**
+Full Stack Developer and AI/ML Engineer
+Building GlamNest 
+
+---
+
+## License
+
+MIT License — free to use and modify.
